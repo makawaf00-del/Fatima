@@ -1,0 +1,79 @@
+body,ul,li,h1,h2,a{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p{
+    font-size: 12px;
+
+}
+header{
+    background-color: chocolate;
+    padding: 90px, 0px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+    z-index: 1;
+}
+
+header h1{
+    color: white;
+    border: 8px solid white;
+    display: inline-block;
+    padding: 6px 12px; 
+    border-radius: 36px;
+}
+.banner{
+    position: relative;
+}
+.banner img{
+    max-width: 100%;
+}
+.banner .Welcome{
+    background-color: aqua;
+    color: white;
+    padding: 60px;
+    font-size: 16px;
+    position: absolute;
+    left: 15px;
+    top: 30%;
+}
+.banner .Welcome span{
+    font-size: 1.4em;
+}
+nav{
+    background-color: aqua;
+    padding: 20px;
+    position: sticky;
+    top: 106px;
+    z-index: 1;
+}
+nav ul{
+    white-space: nowrap;
+    max-width: 1200px;
+    margin:0 auto;
+    text-align: center;
+}
+nav li{
+    width: 25%;
+    display: inline-block;
+    font-size: 24px;
+}
+nav li a{
+    text-decoration: none;
+    color: black;
+}
+nav li a:hover{
+    text-decoration: underline;
+}
+nav li a.join{
+    color: darkorchid;
+}
+main{
+    max-width: 100%;
+    width: 1200px;
+    margin: 80px auto;
+    padding: 0 40PX;
+}
